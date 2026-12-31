@@ -1,0 +1,35 @@
+{
+  "status": "CANDIDATOS VISUAIS REV20, NÃO INSTALADOS. Java preservado mais prata original; Bedrock com ponte visual e atlas estáticos; teste gráfico real pendente. Sem plugins ou informações privadas. Minérios são arte overlay ainda sem ligação.",
+  "base_commit": "99c46e31a744535a4444a0ec447a863bbc5678c2",
+  "java_added_silver_assets": 17,
+  "java_prior_entries_preserved": 4358,
+  "bedrock_mapping_count_private_candidate": 729,
+  "user_categories": {
+    "ligas": 10,
+    "combustiveis_insumos": 5,
+    "equipamentos": 21,
+    "cortes_gordura": 15,
+    "pratos": 13,
+    "pocoes": 23,
+    "reagentes": 4,
+    "prata_3D_novas_artes": 4
+  },
+  "files": {
+    "VoidCraft-REV20-ACOUGUE-ALQUIMIA-FORJA-PRATA-JAVA-CANDIDATE.zip": {
+      "sha256": "ee70fea2a7c8f5f8837772b8d5b22af4c99e339cf53d4c6349b261b71fc48c77",
+      "sha1": "665e61dbd6dad68ad29c56546334a7e677f17894",
+      "bytes": 13327887
+    },
+    "VoidCraft-Itens-Bedrock-1.0.6-REV20-VISUAL-BRIDGE-CANDIDATE.mcpack": {
+      "sha256": "864eea25831aac6971d251494a4812a7af7c920a37150bc1e177715c004ccdbe",
+      "sha1": "4ad415469634e4f9177fbe7347dccee1eded712c",
+      "bytes": 4748424
+    },
+    "VoidCraft-Prata-Cadeia-4-Artes-Modelos3D-REV1-VISUAL-DELTA.zip": {
+      "sha256": "9ac5ea0f76bda73c212d4268889a673d5a327b673cc6b2866a602dcc030b3a9c",
+      "sha1": "0eceb688558fd11768a8520b4b21d4e931fc57bd",
+      "bytes": 145243
+    }
+  },
+  "links_not_deployment": "O mapeamento e a ponte runtime, autorização e QA gráfico são separados. O servidor não foi alterado."
+}
