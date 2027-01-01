@@ -1,0 +1,36 @@
+{
+  "status": "CANDIDATOS VISUAIS, não instalados; renderização Bedrock pendente. Plantas verticais incluem modelos e texturas de três estágios; registro/runtime serão tratados separadamente.",
+  "jogabilidade": "Nenhum plugin, mundo, credencial, configuração de acesso ou dado de jogadores incluído. Não ativa profissões.",
+  "java_preserved_live_entries": 3681,
+  "plantas": [
+    "alface",
+    "cogumelo_luminescente",
+    "flor_do_saber",
+    "gengibre",
+    "hortela",
+    "lavanda",
+    "pimenta",
+    "tomate"
+  ],
+  "catalogos_java": {
+    "assets/voidcraft/items/forja/": 37,
+    "assets/voidcraft_butcher/items/": 30,
+    "assets/voidcraft_alquimia/items/": 28
+  },
+  "arquivos": [
+    {
+      "file": "VoidCraft-Profissoes-Artes3D-01JAN-JAVA-CANDIDATO.zip",
+      "entries": 4449,
+      "vertical_assets": 72,
+      "sha256": "155b900f98d7ec643bd55c2d43e9d6fcaa9ac90c8119737df9b0000b73ce0cad",
+      "bytes": 13717137
+    },
+    {
+      "file": "VoidCraft-Profissoes-Artes3D-01JAN-BEDROCK-CANDIDATO.mcpack",
+      "entries": 990,
+      "vertical_assets": 37,
+      "sha256": "25727682c9d0ff152f290f295920a92347fcef80ae7448e452f6dbc2b05c2d74",
+      "bytes": 5171710
+    }
+  ]
+}
