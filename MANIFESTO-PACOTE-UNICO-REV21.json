@@ -1,0 +1,27 @@
+{
+  "produto": "VoidCraft",
+  "edicao": "REV21 — 02/01/2027",
+  "java": {
+    "arquivo": "VoidCraft-Pacote-Unico-Java-02JAN-REV21.zip",
+    "bytes": 13794498,
+    "sha1": "b09fd64e70016db103c281a767856311c9a89c2f",
+    "sha256": "ef83e0aa807340fcdcdd3e81081cab8ffcc0a8c25522d3c02b63f04137dc79c3",
+    "entradas": 4536
+  },
+  "bedrock": {
+    "arquivo": "VoidCraft-Pacote-Unico-Bedrock-02JAN-REV21.mcpack",
+    "bytes": 6090596,
+    "sha1": "93484c2e6ad7d18833ac676c336a5cfb6d2c4ec1",
+    "sha256": "639330bfa7acf682b0df7ab49108e5a16693cce862a1d8ecc93c405c1ac56287",
+    "entradas": 1737
+  },
+  "origens_visuais": [
+    "base Java publicada 90c8a13ac83c687441f10da3e407e27b37c252d0",
+    "profissões Java/Bedrock 8cec301c6e75d76b51e9d80b7e3f0431ab5a979e",
+    "Maestria e9b5ada6cdb983dfa0894fffaa10ad0699e6a2ff",
+    "quatro pacotes Bedrock anteriormente em uso",
+    "4 ícones originais de velocidade de fabricação"
+  ],
+  "validacao": "Estrutura, integridade, referências e colisões verificadas. Candidato visual, ativação e teste cliente não realizados.",
+  "privacidade": "Somente recursos visuais públicos, nenhum dado de jogador, plugin privado ou credencial."
+}
